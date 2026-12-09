@@ -1,0 +1,1 @@
+When a function returns success but nothing visibly changed, stop trusting the return value: assert the exact effect it was supposed to cause, and treat a missing effect as the failure itself.
